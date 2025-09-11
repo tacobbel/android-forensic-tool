@@ -13,7 +13,7 @@ However, the project is designed in such a way that it can be easily extended wi
 
 # How to run
 ## Linux
-1. Navigate to root directory of the forensic tool ```cd /cesta/k/android-forensic-tool```
+1. Navigate to root directory of the forensic tool ```cd /path/to/android-forensic-tool```
 
 2. Run the ```mount_image_partition``` script with amdin rights ```sudo ./mount_image_partition.sh /image/path.dd /target/directory/path```
     - ```/image/path.dd``` is path to your digital Android image in .dd format
@@ -30,7 +30,7 @@ However, the project is designed in such a way that it can be easily extended wi
    - ```/ouput/dir/path``` is path to a directory where you want ouputs from the app to be stored
 
 ## Windows
-1. Navigate to root directory of the forensic tool ```cd /cesta/k/android-forensic-tool```<br/><br/>
+1. Navigate to root directory of the forensic tool ```cd /path/to/android-forensic-tool```<br/><br/>
 Since we are not able to mount Android image partitions on a Windows machine, we will be skipping steps 2-4 (from Linux guide) related to mounting of the partitions.<br/><br/>
 2. Instead of .dd Android image we will use directory form of Android partitions. Then we can proceed directly to the run of the app using the same command ```python3 -m forensicApp --mount_dir /mount/dir/path --output_dir /output/dir/path```
     - ```/mount/dir/path``` is path to the root directory with subdirectories, each of them representing one partition in firectory form. These subdirectories have to be named according to the partition (system, data, ...)
